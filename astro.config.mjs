@@ -5,7 +5,7 @@ import vercel from '@astrojs/vercel';
 
 // https://astro.build/config
 export default defineConfig({
-    output: 'server',
+    output: 'static',
     adapter: vercel({
         webAnalytics: {
             enabled: true,
@@ -15,9 +15,4 @@ export default defineConfig({
         }
     }),
     integrations: [react(), tailwind()],
-    vite: {
-        ssr: {
-            noExternal: ['@dnd-kit/core', '@dnd-kit/sortable', '@dnd-kit/utilities']
-        }
-    }
 });
