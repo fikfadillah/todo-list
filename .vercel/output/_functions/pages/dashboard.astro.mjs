@@ -227,7 +227,13 @@ const useTaskStore = create()(
     }),
     {
       name: "task-storage",
-      storage: createJSONStorage(() => localStorage),
+      storage: createJSONStorage(() => typeof window !== "undefined" ? localStorage : {
+        getItem: () => null,
+        setItem: () => {
+        },
+        removeItem: () => {
+        }
+      }),
       skipHydration: true
       // Important for SSR to avoid hydration mismatch
     }
