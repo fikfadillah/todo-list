@@ -1,0 +1,164 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { FeatureCard } from "../components/landing/FeatureCard";
+import { ArrowRight, Zap, Layout, Shield } from "lucide-react";
+---
+
+<BaseLayout title="fikTaskFlow - Modern Task Management for Professionals">
+	{/* Hero Section */}
+	<section class="relative pt-20 pb-32 overflow-hidden">
+		<div
+			class="absolute inset-0 bg-gradient-to-b from-indigo-50/50 to-white dark:from-slate-900/50 dark:to-slate-950 pointer-events-none -z-10"
+		>
+		</div>
+
+		<div
+			class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center"
+		>
+			<div
+				class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 text-sm font-medium mb-8 animate-in fade-in slide-in-from-bottom-4 duration-500"
+			>
+				<span class="relative flex h-2 w-2">
+					<span
+						class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"
+					></span>
+					<span
+						class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"
+					></span>
+				</span>
+				v1.0 is now live
+			</div>
+
+			<h1
+				class="text-5xl md:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-6 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-100"
+			>
+				Master Your Day <br />
+				<span
+					class="bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent"
+				>
+					One Task at a Time
+				</span>
+			</h1>
+
+			<p
+				class="max-w-2xl text-xl text-slate-600 dark:text-slate-400 mb-10 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-200"
+			>
+				Experience a new standard in task management. Combining
+				beautiful design with powerful features to help you ship faster.
+			</p>
+
+			<div
+				class="flex flex-col sm:flex-row gap-4 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-300"
+			>
+				<a
+					href="/dashboard"
+					class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all group"
+				>
+					Get Started for Free
+					<ArrowRight
+						className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform"
+					/>
+				</a>
+				<a
+					href="#features"
+					class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-full shadow-sm hover:shadow-md transition-all"
+				>
+					View Features
+				</a>
+			</div>
+
+			{/* Hero Image Mockup */}
+			<div
+				class="mt-20 relative px-4 w-full max-w-5xl mx-auto animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-500"
+			>
+				<div
+					class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-3xl blur opacity-20 -z-10"
+				>
+				</div>
+				<div
+					class="bg-slate-900 rounded-2xl p-2 shadow-2xl border border-slate-700 overflow-hidden ring-1 ring-slate-800/50"
+				>
+					<div
+						class="bg-slate-950 rounded-xl overflow-hidden aspect-[16/9] relative group cursor-default"
+					>
+						<div
+							class="absolute inset-0 flex items-center justify-center text-slate-700 group-hover:text-slate-600 transition-colors"
+						>
+							<span class="text-sm font-mono"
+								>[Interactive Dashboard Preview]</span
+							>
+						</div>
+						<div
+							class="grid grid-cols-12 gap-4 p-8 h-full opacity-40 group-hover:opacity-50 transition-opacity"
+						>
+							<div
+								class="col-span-3 bg-slate-800/50 rounded-lg h-full border border-slate-800"
+							>
+							</div>
+							<div
+								class="col-span-9 bg-slate-800/50 rounded-lg h-full flex flex-col gap-4 border border-slate-800 p-4"
+							>
+								<div
+									class="h-24 bg-slate-700/50 rounded-lg w-full"
+								>
+								</div>
+								<div
+									class="h-10 bg-slate-700/50 rounded-lg w-full"
+								>
+								</div>
+								<div
+									class="h-10 bg-slate-700/50 rounded-lg w-full"
+								>
+								</div>
+								<div
+									class="h-10 bg-slate-700/50 rounded-lg w-full"
+								>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	{/* Features Section */}
+	<section
+		id="features"
+		class="py-24 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800"
+	>
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+			<div class="text-center mb-16 space-y-4">
+				<h2
+					class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"
+				>
+					Everything needed for modern productivity
+				</h2>
+				<p
+					class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg"
+				>
+					Built with cutting-edge technology for speed, reliability,
+					and a delightful user experience.
+				</p>
+			</div>
+
+			<div class="grid md:grid-cols-3 gap-8">
+				<FeatureCard
+					title="Lightning Fast"
+					desc="Optimized for speed with Astro Island Architecture and minimal hydration."
+					icon={Zap}
+				/>
+				<FeatureCard
+					title="Intuitive Design"
+					desc="Clean, distraction-free interface that helps you focus on what matters most."
+					icon={Layout}
+				/>
+				<FeatureCard
+					title="Secure & Private"
+					desc="Your data stays local with advanced persistence strategies. No cloud servers required."
+					icon={Shield}
+				/>
+			</div>
+		</div>
+	</section>
+</BaseLayout>
